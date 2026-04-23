@@ -1,0 +1,9 @@
+/**:
+  ros__parameters:
+    controller_joint_names:
+      - sol_suspansiyon_joint
+      - sol_on_teker_joint
+      - sol_arka_teker_joint
+      - sag_suspansiyon_joint
+      - sag_on_tekerlek_joint
+      - sag_arka_tekerlek_joint

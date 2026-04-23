@@ -1,0 +1,393 @@
+<?xml version="1.0"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="ika_montaj">
+  <link
+    name="sase_link">
+    <inertial>
+      <origin
+        xyz="8.9222E-05 0.11569 6.0809E-05"
+        rpy="0 0 0" />
+      <mass
+        value="11.103" />
+      <inertia
+        ixx="0.10122"
+        ixy="-3.9867E-07"
+        ixz="-4.7747E-07"
+        iyy="0.24448"
+        iyz="6.2839E-10"
+        izz="0.1609" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ika_montaj/meshes/sase_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.75294 0.75294 0.75294 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ika_montaj/meshes/sase_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="sol_suspansiyon_link">
+    <inertial>
+      <origin
+        xyz="0.000436993487153536 0.247361156055326 -0.0423635577630876"
+        rpy="0 0 0" />
+      <mass
+        value="5.78127470372385" />
+      <inertia
+        ixx="0.00849910973446569"
+        ixy="3.4616645057971E-05"
+        ixz="8.523682827465E-07"
+        iyy="0.0111045355749473"
+        iyz="3.47250488095548E-05"
+        izz="0.0141395803028268" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ika_montaj/meshes/sol_suspansiyon_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ika_montaj/meshes/sol_suspansiyon_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="sol_suspansiyon_joint"
+    type="revolute">
+    <origin
+      xyz="0.00020018 0.132 -0.359"
+      rpy="-3.1416 0 0" />
+    <parent
+      link="sase_link" />
+    <child
+      link="sol_suspansiyon_link" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+    <dynamics
+      damping="0.1"
+      friction="0.1" />
+  </joint>
+  <link
+    name="sol_on_teker_link">
+    <inertial>
+      <origin
+        xyz="4.6750723818878E-06 2.41819509416707E-06 0.882901586389568"
+        rpy="0 0 0" />
+      <mass
+        value="4.33739591331732" />
+      <inertia
+        ixx="0.0671858669712864"
+        ixy="9.85482536185643E-07"
+        ixz="1.67362769595341E-10"
+        iyy="0.0671839495058441"
+        iyz="-5.20818840139418E-10"
+        izz="0.131065421581316" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ika_montaj/meshes/sol_on_teker_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ika_montaj/meshes/sol_on_teker_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="sol_on_teker_joint"
+    type="continuous">
+    <origin
+      xyz="0.53179 0.3795 -0.813"
+      rpy="0 0 0" />
+    <parent
+      link="sol_suspansiyon_link" />
+    <child
+      link="sol_on_teker_link" />
+    <axis
+      xyz="0 0 1" />
+    <dynamics
+      damping="0.1"
+      friction="0.1" />
+  </joint>
+  <link
+    name="sol_arka_teker_link">
+    <inertial>
+      <origin
+        xyz="2.14620624583439E-06 -4.75013197087648E-06 -0.0250984128736151"
+        rpy="0 0 0" />
+      <mass
+        value="4.33739576363047" />
+      <inertia
+        ixx="0.0671836171042937"
+        ixy="-4.92328570576867E-07"
+        ixz="2.98125066198334E-10"
+        iyy="0.0671861946320873"
+        iyz="2.51772166206482E-10"
+        izz="0.131065416991067" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ika_montaj/meshes/sol_arka_teker_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ika_montaj/meshes/sol_arka_teker_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="sol_arka_teker_joint"
+    type="continuous">
+    <origin
+      xyz="-0.53179 0.3795 0.095"
+      rpy="0 0 0" />
+    <parent
+      link="sol_suspansiyon_link" />
+    <child
+      link="sol_arka_teker_link" />
+    <axis
+      xyz="0 0 1" />
+    <dynamics
+      damping="0.1"
+      friction="0.1" />
+  </joint>
+  <link
+    name="sag_suspansiyon_link">
+    <inertial>
+      <origin
+        xyz="-0.000436992009669401 0.247361155673003 0.0423635578121336"
+        rpy="0 0 0" />
+      <mass
+        value="5.78127468162968" />
+      <inertia
+        ixx="0.00849910943109858"
+        ixy="-3.46166449400607E-05"
+        ixz="8.52373155685922E-07"
+        iyy="0.0111045352958937"
+        iyz="-3.47250462043766E-05"
+        izz="0.0141395802714974" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ika_montaj/meshes/sag_suspansiyon_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ika_montaj/meshes/sag_suspansiyon_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="sag_suspansiyon_joint"
+    type="revolute">
+    <origin
+      xyz="0.00020018 0.132 0.359"
+      rpy="-3.1416 0 0" />
+    <parent
+      link="sase_link" />
+    <child
+      link="sag_suspansiyon_link" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+    <dynamics
+      damping="0.1"
+      friction="0.1" />
+  </joint>
+  <link
+    name="sag_on_tekerlek_link">
+    <inertial>
+      <origin
+        xyz="-1.37119860821322E-06 5.02464295171201E-06 0.0250984140141361"
+        rpy="0 0 0" />
+      <mass
+        value="4.33739595810797" />
+      <inertia
+        ixx="0.0671841878360686"
+        ixy="-1.1657244936881E-06"
+        ixz="4.01498097684002E-10"
+        iyy="0.0671856299989297"
+        iyz="1.46081198085168E-10"
+        izz="0.131065422812527" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ika_montaj/meshes/sag_on_tekerlek_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ika_montaj/meshes/sag_on_tekerlek_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="sag_on_tekerlek_joint"
+    type="continuous">
+    <origin
+      xyz="0.53179 0.3795 -0.095"
+      rpy="0 0 0" />
+    <parent
+      link="sag_suspansiyon_link" />
+    <child
+      link="sag_on_tekerlek_link" />
+    <axis
+      xyz="0 0 -1" />
+    <dynamics
+      damping="0.1"
+      friction="0.1" />
+  </joint>
+  <link
+    name="sag_arka_tekerlek_link">
+    <inertial>
+      <origin
+        xyz="-1.44143239677597E-06 5.01393542678974E-06 0.0250984149984663"
+        rpy="0 0 0" />
+      <mass
+        value="4.33739581888708" />
+      <inertia
+        ixx="0.0671842142079442"
+        ixy="-1.18473629798833E-06"
+        ixz="1.0140868004501E-10"
+        iyy="0.0671855992941982"
+        iyz="2.31583566010112E-10"
+        izz="0.13106541866971" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ika_montaj/meshes/sag_arka_tekerlek_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ika_montaj/meshes/sag_arka_tekerlek_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="sag_arka_tekerlek_joint"
+    type="continuous">
+    <origin
+      xyz="-0.53179 0.3795 -0.095"
+      rpy="0 0 0" />
+    <parent
+      link="sag_suspansiyon_link" />
+    <child
+      link="sag_arka_tekerlek_link" />
+    <axis
+      xyz="0 0 -1" />
+    <dynamics
+      damping="0.1"
+      friction="0.1" />
+  </joint>
+</robot>

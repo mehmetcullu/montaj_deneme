@@ -1,0 +1,55 @@
+[0.005s] Invoking command in '/home/mehmet/Desktop/ika_montaj/build/ika_montaj': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/mehmet/Desktop/ika_montaj -DCMAKE_INSTALL_PREFIX=/home/mehmet/Desktop/ika_montaj/install/ika_montaj
+[0.041s] -- The C compiler identification is GNU 11.4.0
+[0.076s] -- The CXX compiler identification is GNU 11.4.0
+[0.081s] -- Detecting C compiler ABI info
+[0.129s] -- Detecting C compiler ABI info - done
+[0.134s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.134s] -- Detecting C compile features
+[0.134s] -- Detecting C compile features - done
+[0.136s] -- Detecting CXX compiler ABI info
+[0.186s] -- Detecting CXX compiler ABI info - done
+[0.190s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.191s] -- Detecting CXX compile features
+[0.191s] -- Detecting CXX compile features - done
+[0.192s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.272s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.377s] -- Configuring done
+[0.378s] -- Generating done
+[0.379s] -- Build files have been written to: /home/mehmet/Desktop/ika_montaj/build/ika_montaj
+[0.382s] Invoked command in '/home/mehmet/Desktop/ika_montaj/build/ika_montaj' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/mehmet/Desktop/ika_montaj -DCMAKE_INSTALL_PREFIX=/home/mehmet/Desktop/ika_montaj/install/ika_montaj
+[0.383s] Invoking command in '/home/mehmet/Desktop/ika_montaj/build/ika_montaj': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/mehmet/Desktop/ika_montaj/build/ika_montaj -- -j16 -l16
+[0.407s] Invoked command in '/home/mehmet/Desktop/ika_montaj/build/ika_montaj' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/mehmet/Desktop/ika_montaj/build/ika_montaj -- -j16 -l16
+[0.413s] Invoking command in '/home/mehmet/Desktop/ika_montaj/build/ika_montaj': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/mehmet/Desktop/ika_montaj/build/ika_montaj
+[0.418s] -- Install configuration: ""
+[0.418s] -- Installing: /home/mehmet/Desktop/ika_montaj/install/ika_montaj/share/ika_montaj/config
+[0.418s] -- Installing: /home/mehmet/Desktop/ika_montaj/install/ika_montaj/share/ika_montaj/config/joint_names_ika_montaj.yaml
+[0.418s] -- Installing: /home/mehmet/Desktop/ika_montaj/install/ika_montaj/share/ika_montaj/launch
+[0.418s] -- Installing: /home/mehmet/Desktop/ika_montaj/install/ika_montaj/share/ika_montaj/launch/gazebo.launch.py
+[0.418s] -- Installing: /home/mehmet/Desktop/ika_montaj/install/ika_montaj/share/ika_montaj/launch/display.launch.py
+[0.418s] -- Installing: /home/mehmet/Desktop/ika_montaj/install/ika_montaj/share/ika_montaj/meshes
+[0.418s] -- Installing: /home/mehmet/Desktop/ika_montaj/install/ika_montaj/share/ika_montaj/meshes/sol_on_teker_link.STL
+[0.458s] -- Installing: /home/mehmet/Desktop/ika_montaj/install/ika_montaj/share/ika_montaj/meshes/sase_link.STL
+[0.496s] -- Installing: /home/mehmet/Desktop/ika_montaj/install/ika_montaj/share/ika_montaj/meshes/sag_on_tekerlek_link.STL
+[0.533s] -- Installing: /home/mehmet/Desktop/ika_montaj/install/ika_montaj/share/ika_montaj/meshes/sol_arka_teker_link.STL
+[0.569s] -- Installing: /home/mehmet/Desktop/ika_montaj/install/ika_montaj/share/ika_montaj/meshes/sag_suspansiyon_link.STL
+[0.603s] -- Installing: /home/mehmet/Desktop/ika_montaj/install/ika_montaj/share/ika_montaj/meshes/sag_arka_tekerlek_link.STL
+[0.638s] -- Installing: /home/mehmet/Desktop/ika_montaj/install/ika_montaj/share/ika_montaj/meshes/sol_suspansiyon_link.STL
+[0.671s] -- Installing: /home/mehmet/Desktop/ika_montaj/install/ika_montaj/share/ika_montaj/urdf
+[0.671s] -- Installing: /home/mehmet/Desktop/ika_montaj/install/ika_montaj/share/ika_montaj/urdf/ika_montaj.urdf
+[0.671s] -- Installing: /home/mehmet/Desktop/ika_montaj/install/ika_montaj/share/ika_montaj/urdf/ika_montaj1.urdf
+[0.671s] -- Installing: /home/mehmet/Desktop/ika_montaj/install/ika_montaj/share/ament_index/resource_index/package_run_dependencies/ika_montaj
+[0.672s] -- Installing: /home/mehmet/Desktop/ika_montaj/install/ika_montaj/share/ament_index/resource_index/parent_prefix_path/ika_montaj
+[0.672s] -- Installing: /home/mehmet/Desktop/ika_montaj/install/ika_montaj/share/ika_montaj/environment/ament_prefix_path.sh
+[0.672s] -- Installing: /home/mehmet/Desktop/ika_montaj/install/ika_montaj/share/ika_montaj/environment/ament_prefix_path.dsv
+[0.672s] -- Installing: /home/mehmet/Desktop/ika_montaj/install/ika_montaj/share/ika_montaj/environment/path.sh
+[0.672s] -- Installing: /home/mehmet/Desktop/ika_montaj/install/ika_montaj/share/ika_montaj/environment/path.dsv
+[0.672s] -- Installing: /home/mehmet/Desktop/ika_montaj/install/ika_montaj/share/ika_montaj/local_setup.bash
+[0.672s] -- Installing: /home/mehmet/Desktop/ika_montaj/install/ika_montaj/share/ika_montaj/local_setup.sh
+[0.672s] -- Installing: /home/mehmet/Desktop/ika_montaj/install/ika_montaj/share/ika_montaj/local_setup.zsh
+[0.672s] -- Installing: /home/mehmet/Desktop/ika_montaj/install/ika_montaj/share/ika_montaj/local_setup.dsv
+[0.672s] -- Installing: /home/mehmet/Desktop/ika_montaj/install/ika_montaj/share/ika_montaj/package.dsv
+[0.672s] -- Installing: /home/mehmet/Desktop/ika_montaj/install/ika_montaj/share/ament_index/resource_index/packages/ika_montaj
+[0.672s] -- Installing: /home/mehmet/Desktop/ika_montaj/install/ika_montaj/share/ika_montaj/cmake/ika_montajConfig.cmake
+[0.672s] -- Installing: /home/mehmet/Desktop/ika_montaj/install/ika_montaj/share/ika_montaj/cmake/ika_montajConfig-version.cmake
+[0.672s] -- Installing: /home/mehmet/Desktop/ika_montaj/install/ika_montaj/share/ika_montaj/package.xml
+[0.673s] Invoked command in '/home/mehmet/Desktop/ika_montaj/build/ika_montaj' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/mehmet/Desktop/ika_montaj/build/ika_montaj

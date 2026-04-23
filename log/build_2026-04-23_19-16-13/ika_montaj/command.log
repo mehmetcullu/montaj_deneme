@@ -1,0 +1,6 @@
+Invoking command in '/home/mehmet/Desktop/ika_montaj/build/ika_montaj': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/mehmet/Desktop/ika_montaj -DCMAKE_INSTALL_PREFIX=/home/mehmet/Desktop/ika_montaj/install/ika_montaj
+Invoked command in '/home/mehmet/Desktop/ika_montaj/build/ika_montaj' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/mehmet/Desktop/ika_montaj -DCMAKE_INSTALL_PREFIX=/home/mehmet/Desktop/ika_montaj/install/ika_montaj
+Invoking command in '/home/mehmet/Desktop/ika_montaj/build/ika_montaj': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/mehmet/Desktop/ika_montaj/build/ika_montaj -- -j16 -l16
+Invoked command in '/home/mehmet/Desktop/ika_montaj/build/ika_montaj' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/mehmet/Desktop/ika_montaj/build/ika_montaj -- -j16 -l16
+Invoking command in '/home/mehmet/Desktop/ika_montaj/build/ika_montaj': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/mehmet/Desktop/ika_montaj/build/ika_montaj
+Invoked command in '/home/mehmet/Desktop/ika_montaj/build/ika_montaj' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/mehmet/Desktop/ika_montaj/build/ika_montaj

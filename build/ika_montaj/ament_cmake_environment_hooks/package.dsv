@@ -1,0 +1,4 @@
+source;share/ika_montaj/local_setup.bash
+source;share/ika_montaj/local_setup.dsv
+source;share/ika_montaj/local_setup.sh
+source;share/ika_montaj/local_setup.zsh

@@ -1,0 +1,8 @@
+source;share/ika_montaj/hook/cmake_prefix_path.ps1
+source;share/ika_montaj/hook/cmake_prefix_path.dsv
+source;share/ika_montaj/hook/cmake_prefix_path.sh
+source;share/ika_montaj/local_setup.bash
+source;share/ika_montaj/local_setup.dsv
+source;share/ika_montaj/local_setup.ps1
+source;share/ika_montaj/local_setup.sh
+source;share/ika_montaj/local_setup.zsh

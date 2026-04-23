@@ -1,0 +1,9 @@
+/home/mehmet/Desktop/ika_montaj/build/ika_montaj/CMakeFiles/uninstall.dir
+/home/mehmet/Desktop/ika_montaj/build/ika_montaj/CMakeFiles/ika_montaj_uninstall.dir
+/home/mehmet/Desktop/ika_montaj/build/ika_montaj/CMakeFiles/test.dir
+/home/mehmet/Desktop/ika_montaj/build/ika_montaj/CMakeFiles/edit_cache.dir
+/home/mehmet/Desktop/ika_montaj/build/ika_montaj/CMakeFiles/rebuild_cache.dir
+/home/mehmet/Desktop/ika_montaj/build/ika_montaj/CMakeFiles/list_install_components.dir
+/home/mehmet/Desktop/ika_montaj/build/ika_montaj/CMakeFiles/install.dir
+/home/mehmet/Desktop/ika_montaj/build/ika_montaj/CMakeFiles/install/local.dir
+/home/mehmet/Desktop/ika_montaj/build/ika_montaj/CMakeFiles/install/strip.dir
